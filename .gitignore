@@ -1,0 +1,22 @@
+
+# Frontend
+gym-frontend/node_modules/
+gym-frontend/dist/
+
+# Backend
+gym-api/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Eclipse
+.metadata/
+.settings/
+.classpath
+.project
+
+# Operating system
+.DS_Store
+Thumbs.db
