@@ -129,4 +129,8 @@ This project was developed to gain practical experience in full-stack web develo
 
 ## Author
 
+**Ganesh**
+
+GitHub: https://github.com/ganesh87967
+
 Developed as a Full-Stack Development Project.
